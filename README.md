@@ -468,25 +468,25 @@ For executive slide decks and high-quality outputs, use a DPI of at least:
 
 Before submitting the Unit 1 labs, confirm:
 
-- [ ] Python 3.9+ is installed.
-- [ ] All required libraries are installed.
-- [ ] All required CSV datasets are available.
-- [ ] All notebooks execute successfully after a kernel restart.
-- [ ] Bar charts use a zero baseline.
-- [ ] Time-series plots use connected lines.
-- [ ] Continuous variables use continuous visual channels.
-- [ ] Appropriate sequential/diverging/qualitative palettes are used.
-- [ ] `jet` is avoided for quantitative data.
-- [ ] Histogram bin sensitivity has been examined.
-- [ ] KDE bandwidth sensitivity has been examined.
-- [ ] Bimodal delivery structure is preserved.
-- [ ] Property analysis accounts for property type.
-- [ ] Moving-average lag is acknowledged.
-- [ ] LOESS edge effects are considered.
-- [ ] PNG/SVG exports are generated correctly.
-- [ ] Export quality is at least 110 DPI.
-- [ ] Labels, legends, and colorbars are readable.
-- [ ] No major overlaps or visual encoding warnings remain.
+- [x ] Python 3.9+ is installed.
+- [x ] All required libraries are installed.
+- [x ] All required CSV datasets are available.
+- [x ] All notebooks execute successfully after a kernel restart.
+- [x ] Bar charts use a zero baseline.
+- [x ] Time-series plots use connected lines.
+- [x ] Continuous variables use continuous visual channels.
+- [x ] Appropriate sequential/diverging/qualitative palettes are used.
+- [x ] `jet` is avoided for quantitative data.
+- [x ] Histogram bin sensitivity has been examined.
+- [x ] KDE bandwidth sensitivity has been examined.
+- [x ] Bimodal delivery structure is preserved.
+- [x ] Property analysis accounts for property type.
+- [x ] Moving-average lag is acknowledged.
+- [x ] LOESS edge effects are considered.
+- [x ] PNG/SVG exports are generated correctly.
+- [x ] Export quality is at least 110 DPI.
+- [x ] Labels, legends, and colorbars are readable.
+- [x ] No major overlaps or visual encoding warnings remain.
 
 ---
 
@@ -501,3 +501,6 @@ The five sprint modules covered in this README are:
 5. **PropertyIQ Real Estate Sprint**
 
 Together, these labs cover the core principles of data visualization: visual encoding, scale selection, color theory, distribution analysis, bivariate relationships, smoothing, categorical comparison, graphic formats, and effective analytical communication.
+
+## Assignment Submission
+Completed the PropertyIQ Data Visualization assignment.
